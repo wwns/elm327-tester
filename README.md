@@ -23,20 +23,6 @@ Aplikacja desktopowa w Pythonie (`CustomTkinter` + `pyserial`) do testowania kom
 </p>
 
 ---
-
-### Mifare Classic
-
-<p align="center">
-  <img src="screenshots/tab_mifare_1.png" width="48%" alt="Mifare Classic">
-</p>
-
-Import kluczy, odczyt, zapis, analiza Access Bits, Value Blocks oraz formatowanie kart.
-
----
-
-
-
-
 ## Uruchomienie ze źródeł
 
 ```bash
