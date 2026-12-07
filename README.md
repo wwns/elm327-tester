@@ -11,13 +11,13 @@ Aplikacja desktopowa w Pythonie (`CustomTkinter` + `pyserial`) do testowania kom
 - **Szczegółowy raport i eksport**: podsumowanie identyfikacji, wersja ELM przy każdej komendzie oraz eksport raportu do plików `.txt` i `.json`.
 
 ## Interfejs użytkownika
----
+
 <p align="center">
   <img src="screenshots/main1.png" width="55%" alt="Interfejs użytkownika">
 </p>
 
 ### Szczegółowy raport
-
+---
 <p align="center">
   <img src="screenshots/main2.png" width="55%" alt="Szczegółowy raport">
 </p>
