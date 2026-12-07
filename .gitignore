@@ -1,0 +1,19 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+id_*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Build outputs
+build/
+dist/
+*.spec
