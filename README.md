@@ -10,6 +10,33 @@ Aplikacja desktopowa w Pythonie (`CustomTkinter` + `pyserial`) do testowania kom
 - **Kontrola testu**: pasek postępu z bieżącą komendą oraz przycisk **Przerwij test**.
 - **Szczegółowy raport i eksport**: podsumowanie identyfikacji, wersja ELM przy każdej komendzie oraz eksport raportu do plików `.txt` i `.json`.
 
+## Interfejs użytkownika
+
+<p align="center">
+  <img src="screenshots/main1.png" width="48%" alt="Interfejs użytkownika">
+</p>
+
+### Szczegółowy raport
+
+<p align="center">
+  <img src="screenshots/main2.png" width="48%" alt="Szczegółowy raport">
+</p>
+
+---
+
+### Mifare Classic
+
+<p align="center">
+  <img src="screenshots/tab_mifare_1.png" width="48%" alt="Mifare Classic">
+</p>
+
+Import kluczy, odczyt, zapis, analiza Access Bits, Value Blocks oraz formatowanie kart.
+
+---
+
+
+
+
 ## Uruchomienie ze źródeł
 
 ```bash
